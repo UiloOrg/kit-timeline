@@ -1,0 +1,5 @@
+{
+  "meta.title": "时间轴",
+  "meta.description": "按时间顺序展示事件，支持左右与交替布局、倒序、语义节点颜色与自定义节点。",
+  "examples.FeaturesDemo": "交替、倒序与自定义节点"
+}

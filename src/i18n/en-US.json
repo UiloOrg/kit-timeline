@@ -1,0 +1,16 @@
+{
+  "meta.title": "Timeline",
+  "meta.description": "Show events in chronological order with left, right, alternate layouts, reverse order, semantic node colors, and custom nodes.",
+  "props.mode": "Node and content layout.",
+  "props.reverse": "Whether to reverse the visual order.",
+  "props.size": "Size.",
+  "props.title": "Title.",
+  "props.time": "Time text.",
+  "props.variant": "Node semantic color.",
+  "slots.default": "Timeline items.",
+  "slots.title": "Custom title.",
+  "slots.time": "Custom time.",
+  "slots.dot": "Custom node.",
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Alternate, reverse, and custom nodes"
+}
