@@ -39,15 +39,17 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 import { inject } from 'vue';
 
 import { TIMELINE_KEY } from './UTimeline.vue';
 
-withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   title: '',
   time: '',
   variant: 'default',
 });
+const props = useComponentProps('UTimelineItem', rawProps);
 defineSlots<Slots>();
 
 const size = inject(TIMELINE_KEY, null)?.size;
@@ -56,7 +58,7 @@ const size = inject(TIMELINE_KEY, null)?.size;
 <template>
   <li
     class="u-timeline-item"
-    :class="[`u-timeline-item--${variant}`, size ? `u-timeline-item--${size}` : undefined]"
+    :class="[`u-timeline-item--${props.variant}`, size ? `u-timeline-item--${size}` : undefined]"
   >
     <div class="u-timeline-item__axis">
       <span class="u-timeline-item__dot">
@@ -64,8 +66,8 @@ const size = inject(TIMELINE_KEY, null)?.size;
       </span>
     </div>
     <div class="u-timeline-item__content">
-      <div v-if="time || $slots.time" class="u-timeline-item__time">
-        <slot name="time">{{ time }}</slot>
+      <div v-if="props.time || $slots.time" class="u-timeline-item__time">
+        <slot name="time">{{ props.time }}</slot>
       </div>
       <div v-if="title || $slots.title" class="u-timeline-item__title">
         <slot name="title">{{ title }}</slot>

@@ -48,22 +48,23 @@ export const TIMELINE_KEY: InjectionKey<TimelineContext> = Symbol.for('uilo-time
 </script>
 
 <script setup lang="ts">
-import { useComponentSize } from '@uilo/kit-config';
+import { useComponentSize, useComponentProps } from '@uilo/kit-config';
 import { provide, type ComputedRef, type InjectionKey } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   mode: 'left',
   reverse: false,
 });
-const size = useComponentSize(props, ['sm', 'md'] as const);
+const props = useComponentProps('UTimeline', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md'] as const, 'UTimeline');
 defineSlots<Slots>();
-provide(TIMELINE_KEY, { size });
+provide(TIMELINE_KEY, { size: resolvedSize });
 </script>
 
 <template>
   <ol
     class="u-timeline"
-    :class="[`u-timeline--${mode}`, `u-timeline--${size}`, { 'is-reverse': reverse }]"
+    :class="[`u-timeline--${mode}`, `u-timeline--${resolvedSize}`, { 'is-reverse': reverse }]"
   >
     <slot />
   </ol>
