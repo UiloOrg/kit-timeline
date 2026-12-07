@@ -89,7 +89,7 @@ const size = inject(TIMELINE_KEY, null)?.size;
   position: relative;
   display: flex;
   justify-content: center;
-  width: 12px;
+  width: var(--uilo-size-12);
 }
 
 .u-timeline-item__dot {
@@ -98,9 +98,9 @@ const size = inject(TIMELINE_KEY, null)?.size;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 10px;
-  height: 10px;
-  margin-top: 4px;
+  width: var(--uilo-size-10);
+  height: var(--uilo-size-10);
+  margin-top: var(--uilo-size-4);
   background: var(--uilo-color-border-strong);
   border-radius: var(--uilo-radius-full);
 }
@@ -123,10 +123,10 @@ const size = inject(TIMELINE_KEY, null)?.size;
 
 .u-timeline-item__axis::after {
   position: absolute;
-  top: 16px;
+  top: var(--uilo-size-16);
   bottom: calc(var(--uilo-space-4) * -1);
   left: 50%;
-  width: 1px;
+  width: var(--uilo-size-1);
   background: var(--uilo-color-border-subtle);
   content: '';
   transform: translateX(-50%);

@@ -53,7 +53,7 @@ import { UTimeline, UTimelineItem } from '@uilo/kit-timeline';
 
 .demo-item {
   display: grid;
-  flex: 1 1 280px;
+  flex: 1 1 var(--uilo-size-280);
   gap: var(--uilo-space-2);
   min-width: 0;
 }
@@ -66,10 +66,10 @@ import { UTimeline, UTimelineItem } from '@uilo/kit-timeline';
 }
 
 .custom-dot {
-  width: 12px;
-  height: 12px;
+  width: var(--uilo-size-12);
+  height: var(--uilo-size-12);
   background: var(--uilo-color-action-primary);
-  border: 2px solid var(--uilo-color-bg-surface);
+  border: var(--uilo-size-2) solid var(--uilo-color-bg-surface);
   border-radius: var(--uilo-radius-full);
 }
 </style>
