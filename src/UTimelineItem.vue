@@ -205,4 +205,25 @@ const size = inject(TIMELINE_KEY, null)?.size;
   align-items: flex-start;
   text-align: start;
 }
+
+@media (width <= 640px) {
+  .u-timeline--alternate .u-timeline-item {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--uilo-space-3);
+  }
+
+  .u-timeline--alternate .u-timeline-item__axis,
+  .u-timeline--alternate :where(.u-timeline-item:nth-child(even)) .u-timeline-item__axis {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .u-timeline--alternate .u-timeline-item__content,
+  .u-timeline--alternate :where(.u-timeline-item:nth-child(even)) .u-timeline-item__content {
+    grid-column: 2;
+    grid-row: 1;
+    align-items: flex-start;
+    text-align: start;
+  }
+}
 </style>

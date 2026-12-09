@@ -53,6 +53,7 @@ import { provide, type ComputedRef, type InjectionKey } from 'vue';
 
 const rawProps = withDefaults(defineProps<Props>(), {
   mode: 'left',
+  size: 'md',
   reverse: false,
 });
 const props = useComponentProps('UTimeline', rawProps);
