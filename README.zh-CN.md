@@ -16,7 +16,7 @@
 - 分类：数据展示
 - 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-timeline](https://github.com/UiloOrg/kit-timeline)
-- 文档：[uilo.dev/zh-CN/components/timeline](https://uilo.dev/zh-CN/components/timeline)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/timeline](https://uiloorg.github.io/kit/zh-CN/components/timeline)
 
 ## 安装
 
