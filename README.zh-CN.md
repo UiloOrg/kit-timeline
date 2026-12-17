@@ -13,7 +13,7 @@
 
 按时间顺序展示事件，支持左右与交替布局、倒序、语义节点颜色与自定义节点。
 
-- 分类：数据展示
+- 分类：数据
 - 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-timeline](https://github.com/UiloOrg/kit-timeline)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/timeline](https://uiloorg.github.io/kit/zh-CN/components/timeline)
@@ -32,7 +32,7 @@ import { UTimeline } from '@uilo/kit-timeline';
 
 ## 示例
 
-### 基础用法
+### BasicDemo
 
 ```vue
 <script setup lang="ts">
