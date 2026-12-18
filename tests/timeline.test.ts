@@ -2,8 +2,7 @@ import { mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 import { h } from 'vue';
 
-import UTimeline from '../src/UTimeline.vue';
-import UTimelineItem from '../src/UTimelineItem.vue';
+import { UTimeline, UTimelineItem } from '../src';
 
 const createTimeline = (props: Record<string, unknown> = {}) =>
   mount(UTimeline, {
@@ -49,6 +48,15 @@ describe('UTimeline', () => {
     const wrapper = createTimeline({ size: 'sm' });
     expect(wrapper.classes()).toContain('u-timeline--sm');
     expect(wrapper.find('.u-timeline-item').classes()).toContain('u-timeline-item--sm');
+  });
+
+  it('条目可独立渲染并省略空区块', () => {
+    const wrapper = mount(UTimelineItem, { props: { variant: 'danger' } });
+    expect(wrapper.classes()).toContain('u-timeline-item--danger');
+    expect(wrapper.classes()).not.toContain('u-timeline-item--md');
+    expect(wrapper.find('.u-timeline-item__time').exists()).toBe(false);
+    expect(wrapper.find('.u-timeline-item__title').exists()).toBe(false);
+    expect(wrapper.find('.u-timeline-item__body').exists()).toBe(false);
   });
 
   it('支持自定义节点、标题与时间插槽', () => {
