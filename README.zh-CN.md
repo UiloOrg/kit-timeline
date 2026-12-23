@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-timeline/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 按时间顺序展示事件，支持左右与交替布局、倒序、语义节点颜色与自定义节点。
 
 - 分类：数据
