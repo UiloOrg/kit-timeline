@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-timeline/blob/main/READM
 Show events in chronological order with left, right, alternate layouts, reverse order, semantic node colors, and custom nodes.
 
 - Category: Data
-- Since: 0.2.0
 - Repository: [UiloOrg/kit-timeline](https://github.com/UiloOrg/kit-timeline)
 - Documentation: [uiloorg.github.io/kit/components/timeline](https://uiloorg.github.io/kit/components/timeline)
 
