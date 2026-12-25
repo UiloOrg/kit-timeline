@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-timeline",
   "version": "1.0.0",
-  "description": "Uilo 时间轴组件",
+  "description": "Timeline component for Uilo",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
